@@ -1,0 +1,55 @@
+page {
+    background: #f7f7f7
+}
+
+.container {
+    width: 100%;
+    background-color: #F7F7F7;
+    padding-top: 10rpx;
+}
+
+.no-order {
+    width: 100%;
+    text-align: center;
+    padding-top: 203rpx;
+    background-color: #F7F7F7;
+}
+
+.no-order-img {
+    width: 81rpx;
+    height: 96rpx;
+    margin-bottom: 31rpx;
+}
+
+.no-order .text {
+    font-size: 28rpx;
+    color: #999999;
+    text-align: center
+}
+
+.order-list {
+    width: 100%;
+}
+
+.order-list .a-order {
+    background-color: #fff;
+    padding: 10rpx;
+    border-bottom: 1rpx solid #eee;
+}
+
+.order-list .a-order .order-date {
+    padding: 0 15rpx;
+    display: flex;
+    justify-content: space-between;
+    font-size: 26rpx;
+    align-items: center;
+}
+
+.order-list .a-order .order-date .red {
+    font-size: 26rpx;
+    color: #e64340;
+}
+
+.btn{
+  text-align: right;
+}
